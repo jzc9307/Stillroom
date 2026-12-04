@@ -7,19 +7,35 @@
   <img src="assets/badge-stickers.png" height="34" alt="1,296 stickers">
   <img src="assets/badge-offline.png" height="34" alt="Offline-ready">
 
-  <p><strong><a href="https://github.com/jzc9307/Stillroom/releases">Download Stillroom</a></strong> · <a href="#watch-stillroom">Watch the demo</a> · <a href="#website">Website</a></p>
+  <p><strong><a href="#download">Download Stillroom</a></strong> · <a href="#watch-stillroom">Watch the demo</a> · <a href="#website">Website</a></p>
 </div>
 
 ## Download
 
-Choose your installer under **Assets** on the [Stillroom releases page](https://github.com/jzc9307/Stillroom/releases).
+### v0.7.0
 
-| Platform | What to download | How to install |
+| Platform | Installer | How to install |
 | --- | --- | --- |
-| **Mac** · Apple Silicon · macOS 13+ | `Stillroom-0.7.0-macOS-arm64.dmg` | Open the disk image and drag Stillroom into Applications. |
-| **Windows** · Intel or AMD x64 · Windows 10 or 11 | `Stillroom-0.7.0-Windows-x64-Setup.exe` | Run the installer and open Stillroom from Start. |
+| **Mac** · Apple Silicon · macOS 13+ | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.7.0/Stillroom-0.7.0-macOS-arm64.dmg) | Open the disk image and drag Stillroom into Applications. |
+| **Windows** · Intel or AMD x64 · Windows 10 or 11 | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.7.0/Stillroom-0.7.0-Windows-x64-Setup.exe) | Run the installer and open Stillroom from Start. |
 
-Compare your download against `SHA256SUMS.txt` in the release assets. The Mac build is ad-hoc signed and awaits Apple notarization. The Windows installer is unsigned.
+Verify your installer against [SHA256SUMS.txt](https://github.com/jzc9307/Stillroom/releases/download/v0.7.0/SHA256SUMS.txt). The Mac build is ad-hoc signed and awaits Apple notarization. The Windows installer is unsigned.
+
+Open **Settings → Updates** to check for a newer stable release. If you installed v0.7.0 before the GitHub update source was added, download v0.7.0 again and replace your installed copy.
+
+### Beta versions
+
+Beta downloads become available as each release is uploaded.
+
+| Version | Mac · Apple Silicon | Windows · x64 |
+| --- | --- | --- |
+| v0.6.0 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.6.0/Stillroom-0.6.0-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.6.0/Stillroom-0.6.0-Windows-x64-Setup.exe) |
+| v0.5.0 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.5.0/Stillroom-0.5.0-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.5.0/Stillroom-0.5.0-Windows-x64-Setup.exe) |
+| v0.4.0 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.4.0/Stillroom-0.4.0-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.4.0/Stillroom-0.4.0-Windows-x64-Setup.exe) |
+| v0.3.0 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.3.0/Stillroom-0.3.0-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.3.0/Stillroom-0.3.0-Windows-x64-Setup.exe) |
+| v0.2.1 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.2.1/Stillroom-0.2.1-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.2.1/Stillroom-0.2.1-Windows-x64-Setup.exe) |
+| v0.2.0 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.2.0/Stillroom-0.2.0-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.2.0/Stillroom-0.2.0-Windows-x64-Setup.exe) |
+| v0.1.0 Beta | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.1.0/Stillroom-0.1.0-macOS-arm64.dmg) | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.1.0/Stillroom-0.1.0-Windows-x64-Setup.exe) |
 
 ## Watch Stillroom
 
