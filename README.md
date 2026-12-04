@@ -1,55 +1,75 @@
 <div align="center">
-  <img src="assets/stillroom.png" width="86" height="86" alt="Stillroom aperture icon">
-  <h1>Stillroom</h1>
-  <p>A photo booth for making printable strips, looping GIFs, and short videos.</p>
+  <img src="assets/stillroom-banner.png" width="1280" height="640" alt="Stillroom, a photo booth of your own. Two printed portrait strips lie on a plum backdrop.">
+  <p>Take a set of photos, make it yours, and keep it as a print, a GIF, or a video.</p>
 
   <img src="assets/badge-platforms.png" height="34" alt="Mac, Windows, and web">
   <img src="assets/badge-designs.png" height="34" alt="1,170 frame designs">
   <img src="assets/badge-stickers.png" height="34" alt="1,296 stickers">
   <img src="assets/badge-offline.png" height="34" alt="Offline-ready">
 
-  <p><a href="#download">Download</a> · <a href="#website">Website</a> · <a href="#gallery">Gallery</a></p>
+  <p><strong><a href="https://github.com/jzc9307/Stillroom/releases">Download Stillroom</a></strong> · <a href="#watch-stillroom">Watch the demo</a> · <a href="#website">Website</a></p>
 </div>
-
-![Stillroom booth with a live portrait, full-width filter previews, and the shutter dock](assets/booth.webp)
 
 ## Download
 
-Open **Releases** on this repository and choose **Stillroom 0.7.0**. Pick your installer from **Assets**.
+Choose your installer under **Assets** on the [Stillroom releases page](https://github.com/jzc9307/Stillroom/releases).
 
-| Platform | Installer | Install |
+| Platform | What to download | How to install |
 | --- | --- | --- |
-| macOS 13 or later, Apple Silicon | `Stillroom-0.7.0-macOS-arm64.dmg` | Open the DMG and drag Stillroom to Applications. |
-| Windows 10 or 11, Intel or AMD x64 | `Stillroom-0.7.0-Windows-x64-Setup.exe` | Run the setup file and open Stillroom from Start. |
+| **Mac** · Apple Silicon · macOS 13+ | `Stillroom-0.7.0-macOS-arm64.dmg` | Open the disk image and drag Stillroom into Applications. |
+| **Windows** · Intel or AMD x64 · Windows 10 or 11 | `Stillroom-0.7.0-Windows-x64-Setup.exe` | Run the installer and open Stillroom from Start. |
 
-`SHA256SUMS.txt` is included with the installers. The Mac build is ad-hoc signed and awaits Apple notarization. The Windows installer is unsigned.
+Compare your download against `SHA256SUMS.txt` in the release assets. The Mac build is ad-hoc signed and awaits Apple notarization. The Windows installer is unsigned.
+
+## Watch Stillroom
+
+![Stillroom walkthrough showing the camera countdown, photo selection, frame and sticker editing, and video preview](assets/walkthrough.gif)
+
+## Take the photos
+
+Pick a layout, set the timer, and take up to 12 shots. Try film, digicam, or monochrome filters before you start.
+
+![Stillroom camera and booth settings with portrait previews of the filters](assets/booth.webp)
+
+| Countdown | Review |
+| --- | --- |
+| ![The countdown over a live portrait](assets/countdown.webp) | ![Eight shots beside a zoomable print preview and four numbered slots](assets/review.webp) |
+| Set a 3, 5, or 10 second timer and pause between shots. | Enlarge a shot, pick your favorites, and swap them into the print order. |
+
+## Make the print yours
+
+| Frame library | Filter previews |
+| --- | --- |
+| ![Valentine frame designs in the searchable library](assets/frame-library.webp) | ![Filter previews organized into Everyday, Film, Color, and Monochrome](assets/filter-library.webp) |
+| Search **1,170 frames** by theme, from Lunar New Year to Arcade. | Compare **24 filters** on one of your photos and apply your pick to the print. |
+
+![Stillroom sticker editor with a decorated Valentine photo strip and sticker controls](assets/sticker-editor.webp)
+
+Place, rotate, and resize any of **1,296 stickers**. Add a caption or date stamp, and choose from **25 typefaces** for your title and footer.
+
+## Save it or put it in motion
+
+Preview your finished print as a **photo**, **video**, or **GIF**. Save a PNG or JPG for printing, download an animated version, or get the available formats together in a ZIP. Stillroom produces the files on your device.
+
+![Stillroom print screen showing an animated preview and download controls](assets/print.webp)
+
+## On your phone
+
+The camera fills the screen, with the shutter and filter shortcuts within reach. Review your shots or arrange the final print before opening the editor.
+
+| Booth | Filter previews | Print order |
+| --- | --- | --- |
+| ![Phone camera with a large shutter and filter shortcut](assets/mobile-booth.webp) | ![Phone booth controls with a row of portrait filter previews](assets/mobile-filters.webp) | ![Phone review with the print preview and zoom controls](assets/mobile-review.webp) |
+
+## Make the booth feel like yours
+
+Preview five app themes, adjust the countdown and shutter sounds, or enable subtle button clicks in **Settings**.
+
+![Stillroom Settings with five theme previews and sound controls](assets/settings.webp)
 
 ## Website
 
-The website link is coming soon.
-<!-- When the website is live, replace the line above with [Open Stillroom in your browser](https://your-domain.example). -->
+The browser version link will appear here when it’s ready.
+<!-- Replace the line above with [Open Stillroom in your browser](https://your-domain.example) when the website is live. -->
 
-## Gallery
-
-| Capture | Review |
-| --- | --- |
-| ![A countdown over the camera preview](assets/countdown.webp) | ![Selected photos beside the zoomable print order](assets/review.webp) |
-| Take up to 12 photos with a 3, 5, or 10 second countdown. | Choose your photos, swap their slots, and zoom in to check your layout. |
-
-| Filters | Frames and stickers |
-| --- | --- |
-| ![Searchable filter previews across four categories](assets/filter-library.webp) | ![Decorating a Valentine frame with a bear sticker](assets/sticker-editor.webp) |
-| Preview 24 filters, including warm film, digicam, and monochrome. | Choose among 1,170 frames, 1,296 stickers, and 25 fonts. Drag, resize, rotate, and layer stickers. |
-
-<details>
-<summary>Watch a booth session and see more screens</summary>
-
-![Stillroom walkthrough from capture to export](assets/walkthrough.gif)
-
-| Phone booth | Settings |
-| --- | --- |
-| ![Portrait camera with a thumb-level shutter and filter shortcut](assets/mobile-booth.webp) | ![Theme previews, sound controls, and app updates](assets/settings.webp) |
-
-</details>
-
-Export a PNG or JPG for printing, a looping GIF, or a short video. Photos and exports are rendered on the device. The demo portraits depict a fictional model.
+The banner and demo photos depict fictional models. The gallery shows the running app.
