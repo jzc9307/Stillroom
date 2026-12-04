@@ -1,0 +1,8 @@
+/*
+!/.gitignore
+!/README.md
+!/assets/
+/assets/*
+!/assets/*.png
+!/assets/*.webp
+!/assets/*.gif
