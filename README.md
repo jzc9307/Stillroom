@@ -2,15 +2,35 @@
   <img src="assets/stillroom-banner.png" width="1280" height="640" alt="Stillroom, a photo booth of your own. Two printed portrait strips lie on a plum backdrop.">
   <p>Take a set of photos, make it yours, and keep it as a print, a GIF, or a video.</p>
 
-  <img src="assets/badge-platforms.png" height="34" alt="Mac, Windows, and web">
-  <img src="assets/badge-designs.png" height="34" alt="1,170 frame designs">
-  <img src="assets/badge-stickers.png" height="34" alt="1,296 stickers">
-  <img src="assets/badge-offline.png" height="34" alt="Offline-ready">
+  <img src="assets/badge-platforms.png" width="156" height="34" alt="Mac, Windows, and web">
+  <img src="assets/badge-designs.png" width="146" height="34" alt="1,170 frame designs">
+  <img src="assets/badge-stickers.png" width="110" height="34" alt="1,296 stickers">
+  <img src="assets/badge-offline.png" width="106" height="34" alt="Offline-ready">
 
   <p><strong><a href="#download">Download Stillroom</a></strong> · <a href="#watch-stillroom">Watch the demo</a> · <a href="#website">Website</a></p>
 </div>
 
 ## Download
+
+### v0.8.0
+
+The next countdown starts right after the shutter. Edit has a compact frame palette and a sticker grid you can search and filter while keeping the print in view.
+
+| Platform | Installer |
+| --- | --- |
+| **Mac** · Apple Silicon · macOS 13+ | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.8.0/Stillroom-0.8.0-macOS-arm64.dmg) |
+| **Windows** · Intel or AMD x64 · Windows 10 or 11 | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.8.0/Stillroom-0.8.0-Windows-x64-Setup.exe) |
+
+Downloads become available when v0.8.0 is published. [Installer checksums](https://github.com/jzc9307/Stillroom/releases/download/v0.8.0/SHA256SUMS.txt)
+
+### v0.7.1
+
+| Platform | Installer |
+| --- | --- |
+| **Mac** · Apple Silicon · macOS 13+ | [Download DMG](https://github.com/jzc9307/Stillroom/releases/download/v0.7.1/Stillroom-0.7.1-macOS-arm64.dmg) |
+| **Windows** · Intel or AMD x64 · Windows 10 or 11 | [Download EXE](https://github.com/jzc9307/Stillroom/releases/download/v0.7.1/Stillroom-0.7.1-Windows-x64-Setup.exe) |
+
+This release introduces the expanded camera stage, a horizontal filmstrip, and camera and timer controls during Pause. [Installer checksums](https://github.com/jzc9307/Stillroom/releases/download/v0.7.1/SHA256SUMS.txt)
 
 ### v0.7.0
 
@@ -50,18 +70,25 @@ Pick a layout, set the timer, and take up to 12 shots. Try film, digicam, or mon
 | Countdown | Review |
 | --- | --- |
 | ![The countdown over a live portrait](assets/countdown.webp) | ![Eight shots beside a zoomable print preview and four numbered slots](assets/review.webp) |
-| Set a 3, 5, or 10 second timer and pause between shots. | Enlarge a shot, pick your favorites, and swap them into the print order. |
+| Set a 3, 5, or 10 second timer. The camera expands during capture and the filmstrip follows your latest shot. | Enlarge a shot, pick your favorites, and swap them into the print order. |
+
+| Paused capture |
+| --- |
+| ![Stillroom with the Resume widget and the re-opened timer and camera controls](assets/capture-paused.webp) |
+| Pause to switch cameras or change the timer. Resume for a fresh countdown on the next shot. |
 
 ## Make the print yours
 
 | Frame library | Filter previews |
 | --- | --- |
 | ![Valentine frame designs in the searchable library](assets/frame-library.webp) | ![Filter previews organized into Everyday, Film, Color, and Monochrome](assets/filter-library.webp) |
-| Search **1,170 frames** by theme, from Lunar New Year to Arcade. | Compare **24 filters** on one of your photos and apply your pick to the print. |
+| Search **1,170 frames** by theme, from Lunar New Year to Arcade. | Compare **24 filters** on the sample portrait and apply your pick to the print. |
 
-![Stillroom sticker editor with a decorated Valentine photo strip and sticker controls](assets/sticker-editor.webp)
+| Frame colors | Sticker browser |
+| --- | --- |
+| ![Stillroom’s compact frame color palette and artwork accent next to a print](assets/frame-colors.webp) | ![Stillroom’s sticker grid with search, category, and paging beside the print](assets/sticker-browser.webp) |
 
-Place, rotate, and resize any of **1,296 stickers**. Add a caption or date stamp, and choose from **25 typefaces** for your title and footer.
+Search **1,296 stickers** by name or style, pick a category, and tap a result to place it. Use **Placed** to find your stickers, change their order, or remove one. Add a caption or date stamp with one of **25 typefaces**.
 
 ## Save it or put it in motion
 
@@ -76,6 +103,8 @@ The camera fills the screen, with the shutter and filter shortcuts within reach.
 | Booth | Filter previews | Print order |
 | --- | --- | --- |
 | ![Phone camera with a large shutter and filter shortcut](assets/mobile-booth.webp) | ![Phone booth controls with a row of portrait filter previews](assets/mobile-filters.webp) | ![Phone review with the print preview and zoom controls](assets/mobile-review.webp) |
+
+![Phone Edit screen with a searchable sticker grid and category picker below the print](assets/sticker-mobile.webp)
 
 ## Make the booth feel like yours
 
