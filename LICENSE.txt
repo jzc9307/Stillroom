@@ -1,0 +1,19 @@
+Stillroom End-User License
+Copyright © 2026 Stillroom (jzc9307). All rights reserved except as stated below.
+
+Using Stillroom
+You may download, install, and use Stillroom free of charge for personal or business use. You may share a link to the official download page.
+
+Your photos and exports
+You retain the rights you have in the photos and other content you bring to Stillroom. You may save, print, and share your finished exports, including Stillroom artwork as it appears in those exports. You are responsible for the rights and permissions needed for the content you add.
+
+Stillroom materials
+Stillroom's original code, branding, artwork, and documentation are proprietary. Unless applicable law or a separate license allows it, you need written permission from the copyright holder to redistribute or sell copies of the app, distribute modified versions, or reuse its branding or artwork separately from your finished exports.
+
+Third-party components
+Bundled third-party components and fonts remain subject to their own licenses and notices. Rights granted by those licenses remain in effect.
+
+Warranty
+Stillroom is provided as is, without warranties to the extent permitted by applicable law. Any rights you have under applicable law that cannot be waived are preserved.
+
+License questions can be directed to the maintainer at https://github.com/jzc9307/Stillroom.

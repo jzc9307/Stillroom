@@ -118,3 +118,7 @@ The browser version link will appear here when it’s ready.
 <!-- Replace the line above with [Open Stillroom in your browser](https://your-domain.example) when the website is live. -->
 
 The banner and demo photos depict fictional models. The gallery shows the running app.
+
+## License
+
+Stillroom is free to use under the [Stillroom End-User License](LICENSE.txt). You can save, print, and share your finished exports. Bundled third-party components retain their own licenses.
